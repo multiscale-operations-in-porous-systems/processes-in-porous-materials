@@ -1,0 +1,116 @@
+[
+  {
+    "question": "a) For $\\beta = 0$ (isothermal), read $\\eta$ at $\\Phi = 3$. Give 2 decimals.",
+    "type": "numeric",
+    "answers": [
+      {
+        "type": "value",
+        "value": 0.67,
+        "correct": true,
+        "feedback": "Correct."
+      },
+      {
+        "type": "range",
+        "range": [
+          0.62,
+          0.72
+        ],
+        "correct": true,
+        "feedback": "Within range – check your rounding."
+      },
+      {
+        "type": "default",
+        "feedback": "Incorrect. Try again, or open the hint below."
+      }
+    ],
+    "precision": 2
+  },
+  {
+    "question": "b) For $\\beta = 0.2$, read $\\eta$ at $\\Phi = 3$. Give 1 decimal.",
+    "type": "numeric",
+    "answers": [
+      {
+        "type": "value",
+        "value": 1.7,
+        "correct": true,
+        "feedback": "Correct."
+      },
+      {
+        "type": "range",
+        "range": [
+          1.5,
+          1.9
+        ],
+        "correct": true,
+        "feedback": "Within range – check your rounding."
+      },
+      {
+        "type": "default",
+        "feedback": "Incorrect. Try again, or open the hint below."
+      }
+    ],
+    "precision": 2
+  },
+  {
+    "question": "c) For $\\beta = 0.6$, how many steady states exist at $\\Phi = 0.4$?",
+    "type": "numeric",
+    "answers": [
+      {
+        "type": "value",
+        "value": 3,
+        "correct": true,
+        "feedback": "Correct."
+      },
+      {
+        "type": "range",
+        "range": [
+          2.5,
+          3.5
+        ],
+        "correct": true,
+        "feedback": "Within range – check your rounding."
+      },
+      {
+        "type": "default",
+        "feedback": "Incorrect. Try again, or open the hint below."
+      }
+    ]
+  },
+  {
+    "question": "d) For $\\beta = 0.2$, is there any $\\Phi$ with more than one steady state?",
+    "type": "multiple_choice",
+    "answers": [
+      {
+        "answer": "No",
+        "correct": true,
+        "feedback": "Correct. The $\\beta = 0.2$ curve has a bump but never turns back on itself."
+      },
+      {
+        "answer": "Yes",
+        "correct": false,
+        "feedback": "Look for an S-shape: a vertical line must cross the curve three times. For $\\beta = 0.2$ that never happens."
+      }
+    ]
+  },
+  {
+    "question": "e) Which combination makes multiplicity more likely?",
+    "type": "multiple_choice",
+    "answers": [
+      {
+        "answer": "Large $\\beta$ and large $\\gamma$",
+        "correct": true,
+        "feedback": "Correct. A large heat release and a strongly temperature-sensitive rate give the strong positive feedback that is needed."
+      },
+      {
+        "answer": "Small $\\beta$, large $\\Phi$",
+        "correct": false,
+        "feedback": "At small $\\beta$ the pellet is nearly isothermal, and for an isothermal pellet the solution is unique."
+      },
+      {
+        "answer": "$\\beta < 0$",
+        "correct": false,
+        "feedback": "$\\beta < 0$ (endothermic) cools the interior: negative feedback, so the solution is unique."
+      }
+    ]
+  }
+]

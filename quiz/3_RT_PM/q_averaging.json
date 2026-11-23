@@ -1,0 +1,118 @@
+[
+  {
+    "question": "a) At the pore scale, the surface reaction is a boundary condition. In the averaged equation, it becomes…",
+    "type": "multiple_choice",
+    "answers": [
+      {
+        "answer": "…a volume source term $-a_v k_s\\langle c\\rangle^f$.",
+        "correct": true,
+        "feedback": "Correct."
+      },
+      {
+        "answer": "…an extra contribution to $D_{\\mathrm{eff}}$.",
+        "correct": false,
+        "feedback": "Not entirely wrong. The closure also gives a reaction-dependent correction, but the main effect is the source term."
+      },
+      {
+        "answer": "…a boundary condition at the column wall.",
+        "correct": false,
+        "feedback": "The grain surfaces are inside the REV, not at the column wall."
+      }
+    ],
+    "answer_cols": 1
+  },
+  {
+    "question": "b) System 1: compute $k_s l_f/D_m$, in units of $10^{-5}$.",
+    "type": "numeric",
+    "answers": [
+      {
+        "type": "value",
+        "value": 5,
+        "correct": true,
+        "feedback": "Correct."
+      },
+      {
+        "type": "range",
+        "range": [
+          4.9,
+          5.1
+        ],
+        "correct": true,
+        "feedback": "Within range – check your rounding."
+      },
+      {
+        "type": "default",
+        "feedback": "Incorrect. Try again, or open the hint below."
+      }
+    ],
+    "precision": 2
+  },
+  {
+    "question": "c) System 2: compute $k_s l_f/D_m$.",
+    "type": "numeric",
+    "answers": [
+      {
+        "type": "value",
+        "value": 0.5,
+        "correct": true,
+        "feedback": "Correct."
+      },
+      {
+        "type": "range",
+        "range": [
+          0.49,
+          0.51
+        ],
+        "correct": true,
+        "feedback": "Within range – check your rounding."
+      },
+      {
+        "type": "default",
+        "feedback": "Incorrect. Try again, or open the hint below."
+      }
+    ],
+    "precision": 2
+  },
+  {
+    "question": "d) For which system are $D_{\\mathrm{eff}}$ and $a_v k_s$ trustworthy?",
+    "type": "multiple_choice",
+    "answers": [
+      {
+        "answer": "System 1 only",
+        "correct": true,
+        "feedback": "Correct. Only there is $k_s l_f/D_m \\ll 1$."
+      },
+      {
+        "answer": "Both",
+        "correct": false,
+        "feedback": "System 2 has $k_s l_f/D_m = 0.5$, which is not $\\ll 1$."
+      },
+      {
+        "answer": "System 2 only",
+        "correct": false,
+        "feedback": "Check which number is much smaller than one."
+      },
+      {
+        "answer": "Neither",
+        "correct": false,
+        "feedback": "System 1 has $k_s l_f/D_m = 5\\cdot10^{-5} \\ll 1$."
+      }
+    ]
+  },
+  {
+    "question": "e) True or false: an averaging volume containing one or two grains is enough.",
+    "type": "multiple_choice",
+    "answers": [
+      {
+        "answer": "False",
+        "correct": true,
+        "feedback": "Correct. The REV must contain many grains ($l_f \\ll r_0$) so that the averages do not depend on its exact size and position."
+      },
+      {
+        "answer": "True",
+        "correct": false,
+        "feedback": "With one or two grains, the average changes when the volume is moved or resized. Scale separation $l_f \\ll r_0$ is needed."
+      }
+    ]
+  }
+]

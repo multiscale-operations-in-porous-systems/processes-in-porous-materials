@@ -1,0 +1,155 @@
+[
+  {
+    "question": "a) What is $\\Delta T_{\\max}$ in K?",
+    "type": "numeric",
+    "answers": [
+      {
+        "type": "value",
+        "value": 16,
+        "correct": true,
+        "feedback": "Correct."
+      },
+      {
+        "type": "range",
+        "range": [
+          15.7,
+          16.3
+        ],
+        "correct": true,
+        "feedback": "Within range – check your rounding."
+      },
+      {
+        "type": "default",
+        "feedback": "Incorrect. Try again, or open the hint below."
+      }
+    ],
+    "precision": 2
+  },
+  {
+    "question": "b) What is the Prater number $\\beta = \\Delta T_{\\max}/T_s$? Give 3 decimals.",
+    "type": "numeric",
+    "answers": [
+      {
+        "type": "value",
+        "value": 0.029,
+        "correct": true,
+        "feedback": "Correct."
+      },
+      {
+        "type": "range",
+        "range": [
+          0.028,
+          0.03
+        ],
+        "correct": true,
+        "feedback": "Within range – check your rounding."
+      },
+      {
+        "type": "default",
+        "feedback": "Incorrect. Try again, or open the hint below."
+      }
+    ],
+    "precision": 2
+  },
+  {
+    "question": "c) What is the Arrhenius number $\\gamma = E_A/(RT_s)$? Give 1 decimal.",
+    "type": "numeric",
+    "answers": [
+      {
+        "type": "value",
+        "value": 26.2,
+        "correct": true,
+        "feedback": "Correct."
+      },
+      {
+        "type": "value",
+        "value": 0.0262,
+        "correct": false,
+        "feedback": "You used $E_A$ in kJ/mol. Convert to J/mol."
+      },
+      {
+        "type": "range",
+        "range": [
+          25.8,
+          26.6
+        ],
+        "correct": true,
+        "feedback": "Within range – check your rounding."
+      },
+      {
+        "type": "default",
+        "feedback": "Incorrect. Try again, or open the hint below."
+      }
+    ],
+    "precision": 3
+  },
+  {
+    "question": "d) What is the maximum factor rate(centre)/rate(surface) at equal concentration, $\\exp(\\gamma\\beta/(1+\\beta))$? Give 1 decimal.",
+    "type": "numeric",
+    "answers": [
+      {
+        "type": "value",
+        "value": 2.1,
+        "correct": true,
+        "feedback": "Correct."
+      },
+      {
+        "type": "range",
+        "range": [
+          2.05,
+          2.15
+        ],
+        "correct": true,
+        "feedback": "Within range – check your rounding."
+      },
+      {
+        "type": "default",
+        "feedback": "Incorrect. Try again, or open the hint below."
+      }
+    ],
+    "precision": 2
+  },
+  {
+    "question": "e) Can $\\eta$ exceed 1 here?",
+    "type": "multiple_choice",
+    "answers": [
+      {
+        "answer": "Yes: the hotter interior can more than compensate for the lower concentration.",
+        "correct": true,
+        "feedback": "Correct."
+      },
+      {
+        "answer": "No: $\\eta \\le 1$ by definition, because the concentration inside is always lower than at the surface.",
+        "correct": false,
+        "feedback": "That holds for an isothermal pellet. With $\\beta > 0$, the interior is hotter, so the rate constant is higher there."
+      },
+      {
+        "answer": "No: $\\beta$ is negative for an exothermic reaction.",
+        "correct": false,
+        "feedback": "$\\beta > 0$ for an exothermic reaction, $(-\\Delta H_r) > 0$."
+      }
+    ],
+    "answer_cols": 1
+  },
+  {
+    "question": "f) In real gas–solid reactors, most of the pellet's temperature excess is usually…",
+    "type": "multiple_choice",
+    "answers": [
+      {
+        "answer": "…across the external gas film.",
+        "correct": true,
+        "feedback": "Correct. In gas–solid systems, the ΔT is mostly across the film (Levenspiel 1999, §18.4). Weisz–Hicks is the didactic model for the internal part."
+      },
+      {
+        "answer": "…inside the pellet.",
+        "correct": false,
+        "feedback": "The pellet conducts heat much better than the gas film around it. Most of the ΔT sits in the film (Levenspiel 1999, §18.4)."
+      },
+      {
+        "answer": "…in the reactor wall.",
+        "correct": false,
+        "feedback": "The question is about one pellet: compare the pellet interior with the gas film around it."
+      }
+    ]
+  }
+]

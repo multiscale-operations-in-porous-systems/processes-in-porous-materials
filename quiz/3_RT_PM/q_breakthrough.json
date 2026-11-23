@@ -1,0 +1,102 @@
+[
+  {
+    "question": "a) At $\\mathrm{Pe} = 100$: at which $t^*$ does $c^*$ reach 0.5? Give 2 decimals.",
+    "type": "numeric",
+    "answers": [
+      {
+        "type": "value",
+        "value": 0.99,
+        "correct": true,
+        "feedback": "Correct."
+      },
+      {
+        "type": "range",
+        "range": [
+          0.95,
+          1.03
+        ],
+        "correct": true,
+        "feedback": "Within range – check your rounding."
+      },
+      {
+        "type": "default",
+        "feedback": "Incorrect. Try again, or open the hint below."
+      }
+    ],
+    "precision": 2
+  },
+  {
+    "question": "b) At $\\mathrm{Pe} = 1$: at which $t^*$ does $c^*$ reach 0.1? Give 2 decimals.",
+    "type": "numeric",
+    "answers": [
+      {
+        "type": "value",
+        "value": 0.14,
+        "correct": true,
+        "feedback": "Correct."
+      },
+      {
+        "type": "range",
+        "range": [
+          0.1,
+          0.2
+        ],
+        "correct": true,
+        "feedback": "Within range – check your rounding."
+      },
+      {
+        "type": "default",
+        "feedback": "Incorrect. Try again, or open the hint below."
+      }
+    ],
+    "precision": 2
+  },
+  {
+    "question": "c) Which statement describes the effect of decreasing Pe?",
+    "type": "multiple_choice",
+    "answers": [
+      {
+        "answer": "The tracer arrives earlier and the curve becomes wider and asymmetric; the mean arrival hardly changes.",
+        "correct": true,
+        "feedback": "Correct."
+      },
+      {
+        "answer": "The tracer arrives later, because dispersion slows it down.",
+        "correct": false,
+        "feedback": "Dispersion spreads the front in both directions. Part of the tracer arrives *earlier*."
+      },
+      {
+        "answer": "Nothing changes, because Pe only matters when there is a reaction.",
+        "correct": false,
+        "feedback": "Pe compares advection and dispersion. It matters without reaction too."
+      }
+    ],
+    "answer_cols": 1
+  },
+  {
+    "question": "d) Read the width $t^*_{90} - t^*_{10}$ at $\\mathrm{Pe} = 10$ from the figure. Give 2 decimals.",
+    "type": "numeric",
+    "answers": [
+      {
+        "type": "value",
+        "value": 1.06,
+        "correct": true,
+        "feedback": "Correct."
+      },
+      {
+        "type": "range",
+        "range": [
+          0.95,
+          1.15
+        ],
+        "correct": true,
+        "feedback": "Within range – check your rounding."
+      },
+      {
+        "type": "default",
+        "feedback": "Incorrect. Try again, or open the hint below."
+      }
+    ],
+    "precision": 3
+  }
+]

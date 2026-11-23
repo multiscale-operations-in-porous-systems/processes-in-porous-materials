@@ -1,0 +1,176 @@
+[
+  {
+    "question": "a) System A: what is Pe?",
+    "type": "numeric",
+    "answers": [
+      {
+        "type": "value",
+        "value": 91,
+        "correct": true,
+        "feedback": "Correct."
+      },
+      {
+        "type": "value",
+        "value": 36,
+        "correct": false,
+        "feedback": "You used the Darcy velocity. Pe uses the pore velocity $\\langle u\\rangle^f$."
+      },
+      {
+        "type": "range",
+        "range": [
+          88,
+          94
+        ],
+        "correct": true,
+        "feedback": "Within range – check your rounding."
+      },
+      {
+        "type": "default",
+        "feedback": "Incorrect. Try again, or open the hint below."
+      }
+    ],
+    "precision": 2
+  },
+  {
+    "question": "b) System A: what is Da (with $k_{\\mathrm{eff}} = \\phi k_V$)? Give 2 decimals.",
+    "type": "numeric",
+    "answers": [
+      {
+        "type": "value",
+        "value": 0.4,
+        "correct": true,
+        "feedback": "Correct."
+      },
+      {
+        "type": "value",
+        "value": 1.0,
+        "correct": false,
+        "feedback": "You used $k_V$. Da uses $k_{\\mathrm{eff}} = \\phi k_V$. (Your value is $\\mathrm{Da}/\\phi$.)"
+      },
+      {
+        "type": "range",
+        "range": [
+          0.39,
+          0.41
+        ],
+        "correct": true,
+        "feedback": "Within range – check your rounding."
+      },
+      {
+        "type": "default",
+        "feedback": "Incorrect. Try again, or open the hint below."
+      }
+    ],
+    "precision": 2
+  },
+  {
+    "question": "c) System A: which term(s) may be neglected when you compute the outlet concentration?",
+    "type": "multiple_choice",
+    "answers": [
+      {
+        "answer": "Dispersion",
+        "correct": true,
+        "feedback": "Correct. Pe ≫ 1, so advection dominates over dispersion along the column."
+      },
+      {
+        "answer": "Reaction",
+        "correct": false,
+        "feedback": "$\\mathrm{Da}/\\phi = 1$: reaction and advection are equally fast."
+      },
+      {
+        "answer": "Advection",
+        "correct": false,
+        "feedback": "Advection is the dominant transport mechanism here (Pe ≈ 90)."
+      },
+      {
+        "answer": "None",
+        "correct": false,
+        "feedback": "Pe ≈ 90 ≫ 1, so dispersion changes the conversion by only about 1 % (see Question 7). It does shape the front."
+      }
+    ]
+  },
+  {
+    "question": "d) System B: what is Pe?",
+    "type": "numeric",
+    "answers": [
+      {
+        "type": "value",
+        "value": 13,
+        "correct": true,
+        "feedback": "Correct."
+      },
+      {
+        "type": "value",
+        "value": 4.0,
+        "correct": false,
+        "feedback": "You used $\\langle u\\rangle = e$. Pe uses the pore velocity $\\langle u\\rangle^f = e/\\phi$."
+      },
+      {
+        "type": "range",
+        "range": [
+          12.5,
+          13.8
+        ],
+        "correct": true,
+        "feedback": "Within range – check your rounding."
+      },
+      {
+        "type": "default",
+        "feedback": "Incorrect. Try again, or open the hint below."
+      }
+    ],
+    "precision": 2
+  },
+  {
+    "question": "e) System C: what is Pe? Give 2 decimals.",
+    "type": "numeric",
+    "answers": [
+      {
+        "type": "value",
+        "value": 0.13,
+        "correct": true,
+        "feedback": "Correct."
+      },
+      {
+        "type": "range",
+        "range": [
+          0.12,
+          0.14
+        ],
+        "correct": true,
+        "feedback": "Within range – check your rounding."
+      },
+      {
+        "type": "default",
+        "feedback": "Incorrect. Try again, or open the hint below."
+      }
+    ],
+    "precision": 2
+  },
+  {
+    "question": "f) In which brick does the salt pile up at the drying surface?",
+    "type": "multiple_choice",
+    "answers": [
+      {
+        "answer": "Brick B",
+        "correct": true,
+        "feedback": "Correct. Pe ≫ 1: advection carries the salt to the surface faster than diffusion can spread it back."
+      },
+      {
+        "answer": "Brick C",
+        "correct": false,
+        "feedback": "Pe ≪ 1: diffusion evens out the profile faster than advection can build it up."
+      },
+      {
+        "answer": "Both",
+        "correct": false,
+        "feedback": "Compare the two Péclet numbers: they differ by a factor 100."
+      },
+      {
+        "answer": "Neither",
+        "correct": false,
+        "feedback": "Look at brick B: Pe ≈ 13."
+      }
+    ]
+  }
+]

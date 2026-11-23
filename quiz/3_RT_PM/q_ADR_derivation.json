@@ -1,0 +1,77 @@
+[
+  {
+    "question": "a) Which equation did you derive?",
+    "type": "multiple_choice",
+    "answers": [
+      {
+        "answer": "$\\phi\\,\\dfrac{\\partial\\langle c\\rangle^f}{\\partial t} = -\\langle u\\rangle\\dfrac{\\partial\\langle c\\rangle^f}{\\partial x} + \\dfrac{\\partial}{\\partial x}\\!\\left(\\phi D_{\\mathrm{eff}}\\dfrac{\\partial\\langle c\\rangle^f}{\\partial x}\\right) - \\phi k_V\\langle c\\rangle^f$",
+        "correct": true,
+        "feedback": "Correct."
+      },
+      {
+        "answer": "$\\phi\\,\\dfrac{\\partial\\langle c\\rangle^f}{\\partial t} = -\\langle u\\rangle\\dfrac{\\partial\\langle c\\rangle^f}{\\partial x} + \\phi D_{\\mathrm{eff}}\\dfrac{\\partial^2\\langle c\\rangle^f}{\\partial x^2} - \\phi k_V\\langle c\\rangle^f$",
+        "correct": false,
+        "feedback": "You pulled $\\phi$ out of the dispersive derivative. That is only allowed for constant $\\phi$."
+      },
+      {
+        "answer": "$\\dfrac{\\partial\\langle c\\rangle^f}{\\partial t} = -\\langle u\\rangle\\dfrac{\\partial\\langle c\\rangle^f}{\\partial x} + D_{\\mathrm{eff}}\\dfrac{\\partial^2\\langle c\\rangle^f}{\\partial x^2} - k_V\\langle c\\rangle^f$",
+        "correct": false,
+        "feedback": "Dividing by $\\phi$ turns $\\langle u\\rangle$ into $\\langle u\\rangle^f$. Here the advective velocity is still the Darcy velocity, and $\\phi$ was also pulled out of a derivative."
+      },
+      {
+        "answer": "$\\phi\\,\\dfrac{\\partial\\langle c\\rangle^f}{\\partial t} = -\\langle u\\rangle\\dfrac{\\partial\\langle c\\rangle^f}{\\partial x} + \\dfrac{\\partial}{\\partial x}\\!\\left(\\phi D_{\\mathrm{eff}}\\dfrac{\\partial\\langle c\\rangle^f}{\\partial x}\\right) - k_V\\langle c\\rangle^f$",
+        "correct": false,
+        "feedback": "The rate is per pore-water volume. Per bulk volume it is $\\phi k_V\\langle c\\rangle^f$."
+      }
+    ],
+    "answer_cols": 1
+  },
+  {
+    "question": "b) For constant $\\phi$ and $D_{\\mathrm{eff}}$, the result reduces to the lecture's ADR equation. What is $k_{\\mathrm{eff}}$?",
+    "type": "multiple_choice",
+    "answers": [
+      {
+        "answer": "$\\phi k_V$",
+        "correct": true,
+        "feedback": "Correct. The rate per bulk volume is the rate per pore-water volume times the pore-water fraction."
+      },
+      {
+        "answer": "$k_V/\\phi$",
+        "correct": false,
+        "feedback": "Per bulk volume there is *less* water than per pore volume, so the factor is $\\phi$, not $1/\\phi$."
+      },
+      {
+        "answer": "$k_V$",
+        "correct": false,
+        "feedback": "$k_V$ is per unit pore-water volume. Convert it to per unit bulk volume."
+      }
+    ]
+  },
+  {
+    "question": "c) Which assumptions of this derivation fail in a drying brick? Select all that apply.",
+    "type": "many_choice",
+    "answers": [
+      {
+        "answer": "The pores are fully saturated (constant saturation).",
+        "correct": true,
+        "feedback": "Correct. During drying the saturation drops, so the water content is no longer $\\phi$."
+      },
+      {
+        "answer": "The flow is steady.",
+        "correct": true,
+        "feedback": "Correct. The evaporation rate and the water distribution change in time."
+      },
+      {
+        "answer": "$D_{\\mathrm{eff}}$ is constant.",
+        "correct": true,
+        "feedback": "Correct. $D_{\\mathrm{eff}}$ depends on saturation, and so it changes during drying."
+      },
+      {
+        "answer": "The solute is conserved.",
+        "correct": false,
+        "feedback": "This assumption holds. Salt cannot leave through the evaporating surface, so it is conserved (it only accumulates)."
+      }
+    ],
+    "answer_cols": 1
+  }
+]

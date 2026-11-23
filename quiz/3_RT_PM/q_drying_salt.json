@@ -1,0 +1,114 @@
+[
+  {
+    "question": "a) Which profile follows from zero net flux?",
+    "type": "multiple_choice",
+    "answers": [
+      {
+        "answer": "$\\langle c\\rangle^f(z) = \\langle c\\rangle^f(0)\\,e^{\\langle u\\rangle^f z/D_p}$",
+        "correct": true,
+        "feedback": "Correct."
+      },
+      {
+        "answer": "$\\langle c\\rangle^f(z) = \\langle c\\rangle^f(0)\\,e^{-\\langle u\\rangle^f z/D_p}$",
+        "correct": false,
+        "feedback": "Sign error: this profile would let salt move against the flow, away from the drying surface."
+      },
+      {
+        "answer": "$\\langle c\\rangle^f(z) = \\langle c\\rangle^f(0)\\left(1 + \\langle u\\rangle^f z/D_p\\right)$",
+        "correct": false,
+        "feedback": "A linear profile gives a constant diffusive flux, but the advective flux grows with the concentration. The two can only balance everywhere for an exponential profile."
+      },
+      {
+        "answer": "$\\langle c\\rangle^f(z) = \\langle c\\rangle^f(0)$",
+        "correct": false,
+        "feedback": "A uniform profile has no diffusive flux to balance the advective flux towards the surface."
+      }
+    ],
+    "answer_cols": 1
+  },
+  {
+    "question": "b) What is the concentration ratio surface/bottom for brick C? Give 2 decimals.",
+    "type": "numeric",
+    "answers": [
+      {
+        "type": "value",
+        "value": 1.14,
+        "correct": true,
+        "feedback": "Correct."
+      },
+      {
+        "type": "range",
+        "range": [
+          1.12,
+          1.16
+        ],
+        "correct": true,
+        "feedback": "Within range – check your rounding."
+      },
+      {
+        "type": "default",
+        "feedback": "Incorrect. Try again, or open the hint below."
+      }
+    ],
+    "precision": 3
+  },
+  {
+    "question": "c) For brick B the ratio is huge. Enter $\\log_{10}$ of the ratio, with 1 decimal.",
+    "type": "numeric",
+    "answers": [
+      {
+        "type": "value",
+        "value": 5.8,
+        "correct": true,
+        "feedback": "Correct."
+      },
+      {
+        "type": "value",
+        "value": 13.3,
+        "correct": false,
+        "feedback": "That is the natural logarithm (= Pe). Convert: $\\log_{10} x = \\ln x/\\ln 10$."
+      },
+      {
+        "type": "range",
+        "range": [
+          5.6,
+          6.0
+        ],
+        "correct": true,
+        "feedback": "Within range – check your rounding."
+      },
+      {
+        "type": "default",
+        "feedback": "Incorrect. Try again, or open the hint below."
+      }
+    ],
+    "precision": 2
+  },
+  {
+    "question": "d) Where does salt crystallise first in brick B and in brick C?",
+    "type": "multiple_choice",
+    "answers": [
+      {
+        "answer": "B at the surface (efflorescence), C inside the brick (subflorescence)",
+        "correct": true,
+        "feedback": "Correct. In B the salt accumulates at the surface. In C the profile is nearly flat, so saturation is reached throughout the brick, and in a real (drying-front) situation inside it."
+      },
+      {
+        "answer": "Both at the surface",
+        "correct": false,
+        "feedback": "In brick C, Pe ≈ 0.13: the profile is almost flat, so the surface is hardly favoured."
+      },
+      {
+        "answer": "B inside the brick, C at the surface",
+        "correct": false,
+        "feedback": "It is the other way round: high Pe pushes salt to the surface."
+      },
+      {
+        "answer": "Both inside the brick",
+        "correct": false,
+        "feedback": "In brick B the surface concentration is orders of magnitude higher than inside."
+      }
+    ],
+    "answer_cols": 1
+  }
+]
