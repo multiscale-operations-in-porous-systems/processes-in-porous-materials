@@ -128,33 +128,7 @@
     "precision": 2
   },
   {
-    "question": "e) What is the width of the front at the outlet, $\\sigma = \\sqrt{2D_{\\mathrm{eff}}t}$, in cm?",
-    "type": "numeric",
-    "answers": [
-      {
-        "type": "value",
-        "value": 1.5,
-        "correct": true,
-        "feedback": "Correct."
-      },
-      {
-        "type": "range",
-        "range": [
-          1.45,
-          1.55
-        ],
-        "correct": true,
-        "feedback": "Within range – check your rounding."
-      },
-      {
-        "type": "default",
-        "feedback": "Incorrect. Try again, or open the hint below."
-      }
-    ],
-    "precision": 2
-  },
-  {
-    "question": "f) $\\langle u\\rangle$ is reduced by a factor 100. What is the new $D_{\\mathrm{eff}}$, in units of $10^{-9}\\,\\mathrm{m^2/s}$?",
+    "question": "e) $\\langle u\\rangle$ is reduced by a factor 100. What is the new $D_{\\mathrm{eff}}$, in units of $10^{-9}\\,\\mathrm{m^2/s}$?",
     "type": "numeric",
     "answers": [
       {
@@ -186,7 +160,7 @@
     "precision": 2
   },
   {
-    "question": "g) What happened in (f)?",
+    "question": "f) What happened in (e)?",
     "type": "multiple_choice",
     "answers": [
       {

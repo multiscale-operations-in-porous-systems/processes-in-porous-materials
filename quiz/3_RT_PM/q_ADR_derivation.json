@@ -27,7 +27,7 @@
     "answer_cols": 1
   },
   {
-    "question": "b) For constant $\\phi$ and $D_{\\mathrm{eff}}$, the result reduces to the lecture's ADR equation. What is $k_{\\mathrm{eff}}$?",
+    "question": "b) For constant $\\phi$ and $D_{\\mathrm{eff}}$, the result reduces to the lecture's transport equation. What is $k_{\\mathrm{eff}}$?",
     "type": "multiple_choice",
     "answers": [
       {
