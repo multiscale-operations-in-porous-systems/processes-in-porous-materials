@@ -1,0 +1,215 @@
+[
+  {
+    "question": "a) Compute the Péclet number $\\mathrm{Pe} = \\bar u R/D_m$ of the capillary.",
+    "type": "numeric",
+    "answers": [
+      {
+        "type": "value",
+        "value": 26.7,
+        "correct": true,
+        "feedback": "Correct."
+      },
+      {
+        "type": "value",
+        "value": 53.3,
+        "correct": false,
+        "feedback": "You used the diameter. On the slide, Pe is based on the radius $R$."
+      },
+      {
+        "type": "range",
+        "range": [
+          26.5,
+          26.9
+        ],
+        "correct": true,
+        "feedback": "Within range – check your rounding."
+      },
+      {
+        "type": "default",
+        "feedback": "Incorrect. Try again, or open the hint below."
+      }
+    ],
+    "precision": 3
+  },
+  {
+    "question": "b) Compute the Taylor–Aris dispersion coefficient $D_{\\mathrm{TA}}$, in units of $10^{-8}\\,\\mathrm{m^2/s}$.",
+    "type": "numeric",
+    "answers": [
+      {
+        "type": "value",
+        "value": 2.37,
+        "correct": true,
+        "feedback": "Correct."
+      },
+      {
+        "type": "value",
+        "value": 2.22,
+        "correct": false,
+        "feedback": "This is only the mechanical part $\\bar u^2R^2/(48D_m)$. Add $D_m$."
+      },
+      {
+        "type": "value",
+        "value": 9.04,
+        "correct": false,
+        "feedback": "You used the diameter instead of the radius."
+      },
+      {
+        "type": "range",
+        "range": [
+          2.34,
+          2.4
+        ],
+        "correct": true,
+        "feedback": "Within range – check your rounding."
+      },
+      {
+        "type": "default",
+        "feedback": "Incorrect. Try again, or open the hint below."
+      }
+    ],
+    "precision": 3
+  },
+  {
+    "question": "c) By how many times is the spreading faster than molecular diffusion alone? Compute $D_{\\mathrm{TA}}/D_m$.",
+    "type": "numeric",
+    "answers": [
+      {
+        "type": "value",
+        "value": 15.8,
+        "correct": true,
+        "feedback": "Correct."
+      },
+      {
+        "type": "range",
+        "range": [
+          15.6,
+          16.0
+        ],
+        "correct": true,
+        "feedback": "Within range – check your rounding."
+      },
+      {
+        "type": "default",
+        "feedback": "Incorrect. Try again, or open the hint below."
+      }
+    ],
+    "precision": 2
+  },
+  {
+    "question": "d) Write the mechanical part as $\\alpha_L\\bar u$. What is the dispersivity $\\alpha_L$, in µm?",
+    "type": "numeric",
+    "answers": [
+      {
+        "type": "value",
+        "value": 22,
+        "correct": true,
+        "feedback": "Correct."
+      },
+      {
+        "type": "range",
+        "range": [
+          21.8,
+          22.5
+        ],
+        "correct": true,
+        "feedback": "Within range – check your rounding."
+      },
+      {
+        "type": "default",
+        "feedback": "Incorrect. Try again, or open the hint below."
+      }
+    ],
+    "precision": 2
+  },
+  {
+    "question": "e) Below which mean velocity is the mechanical part smaller than $D_m$? Give the answer in mm/s.",
+    "type": "numeric",
+    "answers": [
+      {
+        "type": "value",
+        "value": 0.26,
+        "correct": true,
+        "feedback": "Correct."
+      },
+      {
+        "type": "value",
+        "value": 6.93,
+        "correct": false,
+        "feedback": "This is the critical Péclet number $\\sqrt{48}$. Convert it to a velocity: $\\bar u = \\mathrm{Pe}\\,D_m/R$."
+      },
+      {
+        "type": "range",
+        "range": [
+          0.255,
+          0.265
+        ],
+        "correct": true,
+        "feedback": "Within range – check your rounding."
+      },
+      {
+        "type": "default",
+        "feedback": "Incorrect. Try again, or open the hint below."
+      }
+    ],
+    "precision": 3
+  },
+  {
+    "question": "f) The mean velocity is halved to $0.50\\,\\mathrm{mm/s}$. What is the new $D_{\\mathrm{TA}}$, in units of $10^{-9}\\,\\mathrm{m^2/s}$?",
+    "type": "numeric",
+    "answers": [
+      {
+        "type": "value",
+        "value": 7.06,
+        "correct": true,
+        "feedback": "Correct."
+      },
+      {
+        "type": "value",
+        "value": 11.9,
+        "correct": false,
+        "feedback": "You halved $D_{\\mathrm{TA}}$. The mechanical part scales with $\\bar u^2$: it drops by a factor 4."
+      },
+      {
+        "type": "range",
+        "range": [
+          6.95,
+          7.15
+        ],
+        "correct": true,
+        "feedback": "Within range – check your rounding."
+      },
+      {
+        "type": "default",
+        "feedback": "Incorrect. Try again, or open the hint below."
+      }
+    ],
+    "precision": 3
+  },
+  {
+    "question": "g) In the capillary, $\\alpha_L = \\bar uR^2/(48D_m)$ grows with the velocity. In a packed bed at high Pe, $\\alpha_L \\approx C\\,d_p$ is constant. Why the difference?",
+    "type": "multiple_choice",
+    "answer_cols": 1,
+    "answers": [
+      {
+        "answer": "In a packed bed, flow paths split and merge at every grain. A solute particle samples new velocities after each grain, even without diffusion, so the spreading length is set by the grain size.",
+        "correct": true,
+        "feedback": "Correct. In a single straight capillary, only diffusion across the tube can move a molecule between fast and slow streamlines, so the spreading grows as diffusion becomes relatively slower."
+      },
+      {
+        "answer": "The flow in a packed bed is turbulent.",
+        "correct": false,
+        "feedback": "At Re < 1 the flow in a packed bed is laminar. The difference comes from the geometry of the flow paths."
+      },
+      {
+        "answer": "Taylor–Aris is wrong for liquids.",
+        "correct": false,
+        "feedback": "Taylor–Aris is exact for one straight capillary at long times. A packed bed simply is not one straight capillary."
+      },
+      {
+        "answer": "In a packed bed, $D_m$ is replaced by $D_p$, which removes the velocity dependence.",
+        "correct": false,
+        "feedback": "Replacing $D_m$ by $D_p$ changes the diffusive part, not the way mechanical dispersion scales with velocity."
+      }
+    ]
+  }
+]

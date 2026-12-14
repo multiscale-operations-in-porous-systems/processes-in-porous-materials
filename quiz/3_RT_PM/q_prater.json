@@ -20,7 +20,7 @@
       },
       {
         "type": "default",
-        "feedback": "Incorrect. Try again, or open the hint below."
+        "feedback": "Incorrect. Try again, or open the solution below."
       }
     ],
     "precision": 2
@@ -46,7 +46,7 @@
       },
       {
         "type": "default",
-        "feedback": "Incorrect. Try again, or open the hint below."
+        "feedback": "Incorrect. Try again, or open the solution below."
       }
     ],
     "precision": 2
@@ -78,7 +78,7 @@
       },
       {
         "type": "default",
-        "feedback": "Incorrect. Try again, or open the hint below."
+        "feedback": "Incorrect. Try again, or open the solution below."
       }
     ],
     "precision": 3
@@ -104,7 +104,7 @@
       },
       {
         "type": "default",
-        "feedback": "Incorrect. Try again, or open the hint below."
+        "feedback": "Incorrect. Try again, or open the solution below."
       }
     ],
     "precision": 2
@@ -114,14 +114,19 @@
     "type": "multiple_choice",
     "answers": [
       {
-        "answer": "Yes: the hotter interior can more than compensate for the lower concentration.",
+        "answer": "No: here $\\gamma\\beta \\approx 0.76 < 1$. The hotter interior speeds up the reaction, but not enough to make up for the lower concentration.",
         "correct": true,
-        "feedback": "Correct."
+        "feedback": "Correct. $\\eta > 1$ needs a strong thermal feedback, roughly $\\gamma\\beta > 1$ (Weisz–Hicks, see Question 9)."
+      },
+      {
+        "answer": "Yes: the hotter interior always more than compensates for the lower concentration.",
+        "correct": false,
+        "feedback": "Only if the thermal feedback is strong enough, roughly $\\gamma\\beta > 1$. Here $\\gamma\\beta = 26.2\\cdot0.029 = 0.76$."
       },
       {
         "answer": "No: $\\eta \\le 1$ by definition, because the concentration inside is always lower than at the surface.",
         "correct": false,
-        "feedback": "That holds for an isothermal pellet. With $\\beta > 0$, the interior is hotter, so the rate constant is higher there."
+        "feedback": "Not by definition: for strongly exothermic reactions ($\\gamma\\beta > 1$), $\\eta > 1$ is possible, see Question 9. Here the feedback is just too weak."
       },
       {
         "answer": "No: $\\beta$ is negative for an exothermic reaction.",

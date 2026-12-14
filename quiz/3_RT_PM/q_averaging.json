@@ -42,7 +42,7 @@
       },
       {
         "type": "default",
-        "feedback": "Incorrect. Try again, or open the hint below."
+        "feedback": "Incorrect. Try again, or open the solution below."
       }
     ],
     "precision": 2
@@ -68,7 +68,7 @@
       },
       {
         "type": "default",
-        "feedback": "Incorrect. Try again, or open the hint below."
+        "feedback": "Incorrect. Try again, or open the solution below."
       }
     ],
     "precision": 2
