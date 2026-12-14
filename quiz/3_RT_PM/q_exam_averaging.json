@@ -1,0 +1,200 @@
+[
+  {
+    "question": "a) How are the superficial average $\\langle c\\rangle$ and the intrinsic average $\\langle c\\rangle^f$ related?",
+    "type": "multiple_choice",
+    "answers": [
+      {
+        "answer": "$\\langle c\\rangle = \\phi\\langle c\\rangle^f$: $\\langle c\\rangle$ is per bulk volume, $\\langle c\\rangle^f$ per fluid volume.",
+        "correct": true,
+        "feedback": "Correct."
+      },
+      {
+        "answer": "$\\langle c\\rangle^f = \\phi\\langle c\\rangle$",
+        "correct": false,
+        "feedback": "You swapped them. $\\langle c\\rangle^f$ is what you measure in a pore-water sample; $\\langle c\\rangle$ also counts the grain volume, so it is smaller."
+      },
+      {
+        "answer": "They are equal, because the solute only exists in the fluid.",
+        "correct": false,
+        "feedback": "The amount is the same, but the volumes you divide by differ by a factor $\\phi$."
+      }
+    ],
+    "answer_cols": 1
+  },
+  {
+    "question": "b) What does $k_s l_f/D_m \\ll 1$ mean for the concentration inside one pore?",
+    "type": "multiple_choice",
+    "answers": [
+      {
+        "answer": "Diffusion across the pore is much faster than the wall reaction, so the concentration is nearly uniform within the pore and the wall concentration equals the pore average.",
+        "correct": true,
+        "feedback": "Correct."
+      },
+      {
+        "answer": "The reaction is so slow that it can be neglected altogether.",
+        "correct": false,
+        "feedback": "The reaction can still matter over the whole column. The condition only concerns the scale of one pore."
+      },
+      {
+        "answer": "Advection is faster than diffusion in the pore.",
+        "correct": false,
+        "feedback": "There is no velocity in this group: it compares reaction with diffusion."
+      }
+    ],
+    "answer_cols": 1
+  },
+  {
+    "question": "c) System (i): compute $k_s l_f/D_m$.",
+    "type": "numeric",
+    "answers": [
+      {
+        "type": "value",
+        "value": 20,
+        "correct": true,
+        "feedback": "Correct."
+      },
+      {
+        "type": "range",
+        "range": [
+          19.5,
+          20.5
+        ],
+        "correct": true,
+        "feedback": "Within range – check your rounding."
+      },
+      {
+        "type": "default",
+        "feedback": "Incorrect. Try again, or open the hint below."
+      }
+    ],
+    "precision": 2
+  },
+  {
+    "question": "d) System (ii): compute $k_s l_f/D_m$, in units of $10^{-4}$.",
+    "type": "numeric",
+    "answers": [
+      {
+        "type": "value",
+        "value": 8.3,
+        "correct": true,
+        "feedback": "Correct."
+      },
+      {
+        "type": "range",
+        "range": [
+          8.2,
+          8.4
+        ],
+        "correct": true,
+        "feedback": "Within range – check your rounding."
+      },
+      {
+        "type": "default",
+        "feedback": "Incorrect. Try again, or open the hint below."
+      }
+    ],
+    "precision": 2
+  },
+  {
+    "question": "e) System (ii): compute $L/l_f$.",
+    "type": "numeric",
+    "answers": [
+      {
+        "type": "value",
+        "value": 12,
+        "correct": true,
+        "feedback": "Correct."
+      },
+      {
+        "type": "range",
+        "range": [
+          11.9,
+          12.1
+        ],
+        "correct": true,
+        "feedback": "Within range – check your rounding."
+      },
+      {
+        "type": "default",
+        "feedback": "Incorrect. Try again, or open the hint below."
+      }
+    ],
+    "precision": 2
+  },
+  {
+    "question": "f) System (i), the calcite column: which condition is violated?",
+    "type": "multiple_choice",
+    "answers": [
+      {
+        "answer": "Only $k_s l_f/D_m \\ll 1$",
+        "correct": true,
+        "feedback": "Correct. $L/l_f = 2000$ leaves room for an REV, but $k_s l_f/D_m = 20 \\gg 1$: the reaction is transport-limited at the pore scale."
+      },
+      {
+        "answer": "Only scale separation",
+        "correct": false,
+        "feedback": "$L/l_f = 2000$: an averaging volume of a few mm fits easily."
+      },
+      {
+        "answer": "Both",
+        "correct": false,
+        "feedback": "Check scale separation again: $L/l_f = 2000$."
+      },
+      {
+        "answer": "Neither, the equation is valid",
+        "correct": false,
+        "feedback": "Check the reaction group: $k_s l_f/D_m = 20$."
+      }
+    ],
+    "answer_cols": 1
+  },
+  {
+    "question": "g) System (ii), the filter plate: which condition is violated?",
+    "type": "multiple_choice",
+    "answers": [
+      {
+        "answer": "Only scale separation",
+        "correct": true,
+        "feedback": "Correct. The reaction is slow ($8\\cdot10^{-4} \\ll 1$), but the plate is only 5 grains thick: no $r_0$ fits between $l_f$ and $L$."
+      },
+      {
+        "answer": "Only $k_s l_f/D_m \\ll 1$",
+        "correct": false,
+        "feedback": "$k_s l_f/D_m = 8\\cdot10^{-4}$ is much smaller than one."
+      },
+      {
+        "answer": "Both",
+        "correct": false,
+        "feedback": "$k_s l_f/D_m = 8\\cdot10^{-4}$ is much smaller than one."
+      },
+      {
+        "answer": "Neither, the equation is valid",
+        "correct": false,
+        "feedback": "\"The reaction is slow\" is not enough: also check $l_f \\ll r_0 \\ll L$."
+      }
+    ],
+    "answer_cols": 1
+  },
+  {
+    "question": "h) Is the $D_{\\mathrm{eff}}$ from the closure problem in the lecture a material property, so that a value computed once for a sandstone can be used at any flow rate?",
+    "type": "multiple_choice",
+    "answers": [
+      {
+        "answer": "No. The closure problem in the lecture was solved without flow and only gives $D_p$. With flow, $D_{\\mathrm{eff}} = D_p + \\alpha_L\\langle u\\rangle^f$ grows with the velocity.",
+        "correct": true,
+        "feedback": "Correct. Only $D_p$ (and $\\alpha_L$, within the scale range of the experiment) can be treated as material properties."
+      },
+      {
+        "answer": "Yes. $\\tau$ depends only on the geometry, so $D_{\\mathrm{eff}}$ does too.",
+        "correct": false,
+        "feedback": "True for $D_p$, but $D_{\\mathrm{eff}}$ also contains mechanical dispersion, which depends on the velocity."
+      },
+      {
+        "answer": "No, because $D_m$ depends on the flow rate.",
+        "correct": false,
+        "feedback": "$D_m$ is a property of the solute and the fluid, not of the flow."
+      }
+    ],
+    "answer_cols": 1
+  }
+]

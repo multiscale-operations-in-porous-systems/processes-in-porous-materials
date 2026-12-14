@@ -1,0 +1,316 @@
+[
+  {
+    "question": "a) Compute the tortuosity $\\tau$ with Maxwell's relation.",
+    "type": "numeric",
+    "answers": [
+      {
+        "type": "value",
+        "value": 1.31,
+        "correct": true,
+        "feedback": "Correct."
+      },
+      {
+        "type": "value",
+        "value": 2.81,
+        "correct": false,
+        "feedback": "Mind the brackets: $\\tau = (3-\\phi)/2$, not $3-\\phi/2$."
+      },
+      {
+        "type": "range",
+        "range": [
+          1.3,
+          1.32
+        ],
+        "correct": true,
+        "feedback": "Within range – check your rounding."
+      },
+      {
+        "type": "default",
+        "feedback": "Incorrect. Try again, or open the hint below."
+      }
+    ],
+    "precision": 3
+  },
+  {
+    "question": "b) Compute the pore diffusivity $D_p$, in units of $10^{-10}\\,\\mathrm{m^2/s}$.",
+    "type": "numeric",
+    "answers": [
+      {
+        "type": "value",
+        "value": 9.2,
+        "correct": true,
+        "feedback": "Correct."
+      },
+      {
+        "type": "value",
+        "value": 12,
+        "correct": false,
+        "feedback": "This is $D_m$. Divide by $\\tau$."
+      },
+      {
+        "type": "value",
+        "value": 15.7,
+        "correct": false,
+        "feedback": "You multiplied by $\\tau$. A tortuous path makes diffusion slower: $D_p = D_m/\\tau$."
+      },
+      {
+        "type": "range",
+        "range": [
+          9.0,
+          9.3
+        ],
+        "correct": true,
+        "feedback": "Within range – check your rounding."
+      },
+      {
+        "type": "default",
+        "feedback": "Incorrect. Try again, or open the hint below."
+      }
+    ],
+    "precision": 3
+  },
+  {
+    "question": "c) Compute the pore velocity $\\langle u\\rangle^f$, in units of $10^{-6}\\,\\mathrm{m/s}$.",
+    "type": "numeric",
+    "answers": [
+      {
+        "type": "value",
+        "value": 11.8,
+        "correct": true,
+        "feedback": "Correct."
+      },
+      {
+        "type": "value",
+        "value": 4.5,
+        "correct": false,
+        "feedback": "This is the Darcy velocity. The fluid only flows through the pores: divide by $\\phi$."
+      },
+      {
+        "type": "value",
+        "value": 1.71,
+        "correct": false,
+        "feedback": "You multiplied by $\\phi$. Divide instead: the pore velocity is larger than the Darcy velocity."
+      },
+      {
+        "type": "range",
+        "range": [
+          11.6,
+          12.0
+        ],
+        "correct": true,
+        "feedback": "Within range – check your rounding."
+      },
+      {
+        "type": "default",
+        "feedback": "Incorrect. Try again, or open the hint below."
+      }
+    ],
+    "precision": 3
+  },
+  {
+    "question": "d) Compute the effective diffusivity $D_{\\mathrm{eff}} = D_p + \\alpha_L\\langle u\\rangle^f$, in units of $10^{-9}\\,\\mathrm{m^2/s}$.",
+    "type": "numeric",
+    "answers": [
+      {
+        "type": "value",
+        "value": 10.4,
+        "correct": true,
+        "feedback": "Correct."
+      },
+      {
+        "type": "value",
+        "value": 4.5,
+        "correct": false,
+        "feedback": "You used the Darcy velocity in the dispersion term. Use $\\langle u\\rangle^f$."
+      },
+      {
+        "type": "value",
+        "value": 10.7,
+        "correct": false,
+        "feedback": "You used $D_m$ instead of $D_p$."
+      },
+      {
+        "type": "range",
+        "range": [
+          10.2,
+          10.55
+        ],
+        "correct": true,
+        "feedback": "Within range – check your rounding."
+      },
+      {
+        "type": "default",
+        "feedback": "Incorrect. Try again, or open the hint below."
+      }
+    ],
+    "precision": 3
+  },
+  {
+    "question": "e) Which spreading mechanism dominates?",
+    "type": "multiple_choice",
+    "answers": [
+      {
+        "answer": "Mechanical dispersion: $\\alpha_L\\langle u\\rangle^f$ is about 10 times $D_p$.",
+        "correct": true,
+        "feedback": "Correct."
+      },
+      {
+        "answer": "Molecular diffusion: $D_p$ is larger than $\\alpha_L\\langle u\\rangle^f$.",
+        "correct": false,
+        "feedback": "Compare the two numbers: $9.5\\cdot10^{-9}$ vs. $9.2\\cdot10^{-10}\\,\\mathrm{m^2/s}$."
+      },
+      {
+        "answer": "Both contribute equally.",
+        "correct": false,
+        "feedback": "Compare the two numbers: they differ by about a factor 10."
+      }
+    ],
+    "answer_cols": 1
+  },
+  {
+    "question": "f) Compute the effective rate constant $k_{\\mathrm{eff}}$, in units of $10^{-6}\\,\\mathrm{s^{-1}}$.",
+    "type": "numeric",
+    "answers": [
+      {
+        "type": "value",
+        "value": 6.98,
+        "correct": true,
+        "feedback": "Correct."
+      },
+      {
+        "type": "range",
+        "range": [
+          6.9,
+          7.05
+        ],
+        "correct": true,
+        "feedback": "Within range – check your rounding."
+      },
+      {
+        "type": "default",
+        "feedback": "Incorrect. Try again, or open the hint below."
+      }
+    ],
+    "precision": 3
+  },
+  {
+    "question": "g) Compute the Damköhler number $\\mathrm{Da} = k_{\\mathrm{eff}}L/\\langle u\\rangle^f$ of the barrier.",
+    "type": "numeric",
+    "answers": [
+      {
+        "type": "value",
+        "value": 0.35,
+        "correct": true,
+        "feedback": "Correct."
+      },
+      {
+        "type": "value",
+        "value": 0.93,
+        "correct": false,
+        "feedback": "This is $\\mathrm{Da}/\\phi$. The question asks for $\\mathrm{Da}$ itself."
+      },
+      {
+        "type": "range",
+        "range": [
+          0.34,
+          0.36
+        ],
+        "correct": true,
+        "feedback": "Within range – check your rounding."
+      },
+      {
+        "type": "default",
+        "feedback": "Incorrect. Try again, or open the hint below."
+      }
+    ],
+    "precision": 2
+  },
+  {
+    "question": "h) The Péclet number of the barrier is $\\mathrm{Pe} = \\langle u\\rangle^f L/D_{\\mathrm{eff}} \\approx 680$. What does this mean for the barrier?",
+    "type": "multiple_choice",
+    "answers": [
+      {
+        "answer": "Dispersion is negligible. The reaction ($\\mathrm{Da}/\\phi \\approx 0.9$) is about as fast as advection through the barrier, so the reaction does not dominate: only part of the contaminant is removed.",
+        "correct": true,
+        "feedback": "Correct."
+      },
+      {
+        "answer": "The reaction dominates: almost all contaminant is removed.",
+        "correct": false,
+        "feedback": "That would need $\\mathrm{Da}/\\phi \\gg 1$. Here it is about 1."
+      },
+      {
+        "answer": "Dispersion dominates, so the contaminant spreads over the whole barrier.",
+        "correct": false,
+        "feedback": "$\\mathrm{Pe} \\gg 1$: advection is much faster than dispersion over the barrier thickness."
+      }
+    ],
+    "answer_cols": 1
+  },
+  {
+    "question": "i) The grains are replaced by coarser ones with $d_p = 1.6\\,\\mathrm{mm}$, at the same porosity and Darcy velocity. What happens to $D_p$?",
+    "type": "multiple_choice",
+    "answers": [
+      {
+        "answer": "Unchanged",
+        "correct": true,
+        "feedback": "Correct. Maxwell's $\\tau$ depends on $\\phi$ only."
+      },
+      {
+        "answer": "Doubles",
+        "correct": false,
+        "feedback": "Maxwell's $\\tau$ depends on $\\phi$ only, and $\\phi$ is unchanged."
+      },
+      {
+        "answer": "Halves",
+        "correct": false,
+        "feedback": "Maxwell's $\\tau$ depends on $\\phi$ only, and $\\phi$ is unchanged."
+      }
+    ],
+    "answer_cols": 3
+  },
+  {
+    "question": "j) …and to the mechanical dispersion $\\alpha_L\\langle u\\rangle^f$?",
+    "type": "multiple_choice",
+    "answers": [
+      {
+        "answer": "Doubles",
+        "correct": true,
+        "feedback": "Correct. $\\alpha_L \\propto d_p$, and $\\langle u\\rangle^f$ is unchanged."
+      },
+      {
+        "answer": "Unchanged",
+        "correct": false,
+        "feedback": "$\\alpha_L$ scales with the grain size."
+      },
+      {
+        "answer": "Halves",
+        "correct": false,
+        "feedback": "Larger grains give a larger dispersivity, $\\alpha_L \\propto d_p$."
+      }
+    ],
+    "answer_cols": 3
+  },
+  {
+    "question": "k) …and to $k_{\\mathrm{eff}}$?",
+    "type": "multiple_choice",
+    "answers": [
+      {
+        "answer": "Halves",
+        "correct": true,
+        "feedback": "Correct. $a_v \\propto 1/d_p$: coarser grains have less surface per bulk volume."
+      },
+      {
+        "answer": "Unchanged",
+        "correct": false,
+        "feedback": "$k_s$ is unchanged, but $a_v$ is not."
+      },
+      {
+        "answer": "Doubles",
+        "correct": false,
+        "feedback": "Coarser grains have *less* surface per bulk volume: $a_v \\propto 1/d_p$."
+      }
+    ],
+    "answer_cols": 3
+  }
+]
