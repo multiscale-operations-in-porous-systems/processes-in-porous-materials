@@ -1,6 +1,6 @@
 [
   {
-    "question": "a) Compute the Péclet number $\\mathrm{Pe} = \\bar u R/D_m$ of the capillary.",
+    "question": "a) Compute the Péclet number of the capillary.",
     "type": "numeric",
     "answers": [
       {
@@ -191,19 +191,19 @@
     "answer_cols": 1,
     "answers": [
       {
-        "answer": "In a packed bed, flow paths split and merge at every grain. A solute particle samples new velocities after each grain, even without diffusion, so the spreading length is set by the grain size.",
+        "answer": "Flow paths split and merge at every grain, so velocities are resampled even without diffusion.",
         "correct": true,
-        "feedback": "Correct. In a single straight capillary, only diffusion across the tube can move a molecule between fast and slow streamlines, so the spreading grows as diffusion becomes relatively slower."
+        "feedback": "Correct. A solute particle samples new velocities after each grain, so the spreading length is set by the grain size. In a single straight capillary, only diffusion across the tube can move a molecule between fast and slow streamlines, so the spreading grows as diffusion becomes relatively slower."
       },
       {
-        "answer": "The flow in a packed bed is turbulent.",
+        "answer": "The flow in a packed bed is turbulent, which mixes the solute after every grain.",
         "correct": false,
         "feedback": "At Re < 1 the flow in a packed bed is laminar. The difference comes from the geometry of the flow paths."
       },
       {
-        "answer": "Taylor–Aris is wrong for liquids.",
+        "answer": "Taylor–Aris holds only for gases, so it does not apply to water in a packed bed.",
         "correct": false,
-        "feedback": "Taylor–Aris is exact for one straight capillary at long times. A packed bed simply is not one straight capillary."
+        "feedback": "Taylor–Aris holds for liquids and gases: it is exact for one straight capillary at long times. A packed bed simply is not one straight capillary."
       },
       {
         "answer": "In a packed bed, $D_m$ is replaced by $D_p$, which removes the velocity dependence.",

@@ -48,11 +48,11 @@
     ]
   },
   {
-    "question": "c) Which assumptions of this derivation fail in a drying brick? Select all that apply.",
+    "question": "c) Which assumptions of this derivation <b>fail</b> in a drying brick? Select all that apply.",
     "type": "many_choice",
     "answers": [
       {
-        "answer": "The pores are fully saturated (constant saturation).",
+        "answer": "The pores are fully saturated.",
         "correct": true,
         "feedback": "Correct. During drying the saturation drops, so the water content is no longer $\\phi$."
       },

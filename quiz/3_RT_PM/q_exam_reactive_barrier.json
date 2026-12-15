@@ -160,7 +160,7 @@
         "feedback": "Compare the two numbers: $9.5\\cdot10^{-9}$ vs. $9.2\\cdot10^{-10}\\,\\mathrm{m^2/s}$."
       },
       {
-        "answer": "Both contribute equally.",
+        "answer": "Both: $D_p$ and $\\alpha_L\\langle u\\rangle^f$ are of the same size.",
         "correct": false,
         "feedback": "Compare the two numbers: they differ by about a factor 10."
       }
@@ -230,14 +230,14 @@
     "type": "multiple_choice",
     "answers": [
       {
-        "answer": "Dispersion is negligible. The reaction ($\\mathrm{Da}/\\phi \\approx 0.9$) is about as fast as advection through the barrier, so the reaction does not dominate: only part of the contaminant is removed.",
+        "answer": "Dispersion is negligible, and only part of the contaminant is removed.",
         "correct": true,
-        "feedback": "Correct."
+        "feedback": "Correct. $\\mathrm{Pe} \\gg 1$, so dispersion is negligible. The reaction ($\\mathrm{Da}/\\phi \\approx 0.9$) is about as fast as advection through the barrier, so the reaction does not dominate: only part of the contaminant is removed."
       },
       {
-        "answer": "The reaction dominates: almost all contaminant is removed.",
+        "answer": "Dispersion is negligible, and almost all of the contaminant is removed.",
         "correct": false,
-        "feedback": "That would need $\\mathrm{Da}/\\phi \\gg 1$. Here it is about 1."
+        "feedback": "Dispersion is indeed negligible, but removing almost everything would need $\\mathrm{Da}/\\phi \\gg 1$. Here it is about 1."
       },
       {
         "answer": "Dispersion dominates, so the contaminant spreads over the whole barrier.",

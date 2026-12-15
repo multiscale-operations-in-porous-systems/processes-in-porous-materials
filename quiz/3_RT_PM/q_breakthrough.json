@@ -56,17 +56,17 @@
     "type": "multiple_choice",
     "answers": [
       {
-        "answer": "The tracer arrives earlier and the curve becomes wider and asymmetric; the mean arrival hardly changes.",
+        "answer": "The tracer arrives earlier and the curve widens; the mean arrival hardly changes.",
         "correct": true,
-        "feedback": "Correct."
+        "feedback": "Correct. Dispersion spreads the front in both directions, so the curve becomes wider and asymmetric, while the mean arrival hardly changes."
       },
       {
-        "answer": "The tracer arrives later, because dispersion slows it down.",
+        "answer": "The tracer arrives later and the curve widens, because dispersion slows it down.",
         "correct": false,
         "feedback": "Dispersion spreads the front in both directions. Part of the tracer arrives *earlier*."
       },
       {
-        "answer": "Nothing changes, because Pe only matters when there is a reaction.",
+        "answer": "Nothing changes, because Pe only matters when a reaction takes place in the column.",
         "correct": false,
         "feedback": "Pe compares advection and dispersion. It matters without reaction too."
       }

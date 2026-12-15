@@ -97,7 +97,7 @@
     "type": "multiple_choice",
     "answers": [
       {
-        "answer": "Large $\\beta$ and large $\\gamma$",
+        "answer": "Large $\\beta$, large $\\gamma$",
         "correct": true,
         "feedback": "Correct. A large heat release and a strongly temperature-sensitive rate give the strong positive feedback that is needed."
       },
@@ -107,7 +107,7 @@
         "feedback": "At small $\\beta$ the pellet is nearly isothermal, and for an isothermal pellet the solution is unique."
       },
       {
-        "answer": "$\\beta < 0$",
+        "answer": "Negative $\\beta$, large $\\gamma$",
         "correct": false,
         "feedback": "$\\beta < 0$ (endothermic) cools the interior: negative feedback, so the solution is unique."
       }

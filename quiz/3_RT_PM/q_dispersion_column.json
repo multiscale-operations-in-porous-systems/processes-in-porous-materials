@@ -164,17 +164,17 @@
     "type": "multiple_choice",
     "answers": [
       {
-        "answer": "Mechanical dispersion scales with the velocity and is now negligible. Diffusion, which does not depend on flow, dominates.",
+        "answer": "Mechanical dispersion is now negligible, so diffusion dominates $D_{\\mathrm{eff}}$.",
         "correct": true,
-        "feedback": "Correct."
+        "feedback": "Correct. Mechanical dispersion scales with the velocity and is now negligible. Diffusion, which does not depend on flow, dominates."
       },
       {
-        "answer": "$D_{\\mathrm{eff}}$ dropped by a factor 100, because everything scales with the velocity.",
+        "answer": "$D_{\\mathrm{eff}}$ dropped by a factor 100, because all of it scales with the velocity.",
         "correct": false,
         "feedback": "Only $\\alpha_L\\langle u\\rangle^f$ scales with the velocity. $D_p$ stays."
       },
       {
-        "answer": "Mechanical dispersion still dominates, because $\\alpha_L > d_p$.",
+        "answer": "Mechanical dispersion still dominates, because $\\alpha_L$ is larger than $d_p$.",
         "correct": false,
         "feedback": "Compare $\\alpha_L\\langle u\\rangle^f = 10^{-10}$ with $D_p = 10^{-9}\\,\\mathrm{m^2/s}$."
       }

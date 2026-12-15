@@ -114,47 +114,26 @@
     "type": "multiple_choice",
     "answers": [
       {
-        "answer": "No: here $\\gamma\\beta \\approx 0.76 < 1$. The hotter interior speeds up the reaction, but not enough to make up for the lower concentration.",
+        "answer": "No: here $\\gamma\\beta \\approx 0.76$, so the thermal feedback is too weak.",
         "correct": true,
-        "feedback": "Correct. $\\eta > 1$ needs a strong thermal feedback, roughly $\\gamma\\beta > 1$ (Weisz–Hicks, see Question 9)."
+        "feedback": "Correct. The hotter interior speeds up the reaction, but not enough to make up for the lower concentration. $\\eta > 1$ needs a strong thermal feedback, roughly $\\gamma\\beta > 1$ (Weisz–Hicks, see Question 9)."
       },
       {
-        "answer": "Yes: the hotter interior always more than compensates for the lower concentration.",
+        "answer": "Yes: the hotter interior always outweighs the lower concentration.",
         "correct": false,
         "feedback": "Only if the thermal feedback is strong enough, roughly $\\gamma\\beta > 1$. Here $\\gamma\\beta = 26.2\\cdot0.029 = 0.76$."
       },
       {
-        "answer": "No: $\\eta \\le 1$ by definition, because the concentration inside is always lower than at the surface.",
+        "answer": "No: $\\eta \\le 1$ by definition, since the interior concentration is lower.",
         "correct": false,
         "feedback": "Not by definition: for strongly exothermic reactions ($\\gamma\\beta > 1$), $\\eta > 1$ is possible, see Question 9. Here the feedback is just too weak."
       },
       {
-        "answer": "No: $\\beta$ is negative for an exothermic reaction.",
+        "answer": "No: $\\beta$ is negative for an exothermic reaction like this one.",
         "correct": false,
         "feedback": "$\\beta > 0$ for an exothermic reaction, $(-\\Delta H_r) > 0$."
       }
     ],
     "answer_cols": 1
-  },
-  {
-    "question": "f) In real gas–solid reactors, most of the pellet's temperature excess is usually…",
-    "type": "multiple_choice",
-    "answers": [
-      {
-        "answer": "…across the external gas film.",
-        "correct": true,
-        "feedback": "Correct. In gas–solid systems, the ΔT is mostly across the film (Levenspiel 1999, §18.4). Weisz–Hicks is the didactic model for the internal part."
-      },
-      {
-        "answer": "…inside the pellet.",
-        "correct": false,
-        "feedback": "The pellet conducts heat much better than the gas film around it. Most of the ΔT sits in the film (Levenspiel 1999, §18.4)."
-      },
-      {
-        "answer": "…in the reactor wall.",
-        "correct": false,
-        "feedback": "The question is about one pellet: compare the pellet interior with the gas film around it."
-      }
-    ]
   }
 ]

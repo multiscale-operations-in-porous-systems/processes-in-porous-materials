@@ -4,17 +4,17 @@
     "type": "multiple_choice",
     "answers": [
       {
-        "answer": "$\\langle c\\rangle = \\phi\\langle c\\rangle^f$: $\\langle c\\rangle$ is per bulk volume, $\\langle c\\rangle^f$ per fluid volume.",
+        "answer": "$\\langle c\\rangle = \\phi\\langle c\\rangle^f$, because $\\langle c\\rangle$ is taken per bulk volume.",
         "correct": true,
-        "feedback": "Correct."
+        "feedback": "Correct. $\\langle c\\rangle$ is per bulk volume, $\\langle c\\rangle^f$ per fluid volume."
       },
       {
-        "answer": "$\\langle c\\rangle^f = \\phi\\langle c\\rangle$",
+        "answer": "$\\langle c\\rangle^f = \\phi\\langle c\\rangle$, because $\\langle c\\rangle$ also counts the grain volume.",
         "correct": false,
         "feedback": "You swapped them. $\\langle c\\rangle^f$ is what you measure in a pore-water sample; $\\langle c\\rangle$ also counts the grain volume, so it is smaller."
       },
       {
-        "answer": "They are equal, because the solute only exists in the fluid.",
+        "answer": "$\\langle c\\rangle = \\langle c\\rangle^f$, because the solute only exists in the fluid.",
         "correct": false,
         "feedback": "The amount is the same, but the volumes you divide by differ by a factor $\\phi$."
       }
@@ -26,17 +26,17 @@
     "type": "multiple_choice",
     "answers": [
       {
-        "answer": "Diffusion across the pore is much faster than the wall reaction, so the concentration is nearly uniform within the pore and the wall concentration equals the pore average.",
+        "answer": "Diffusion across the pore is fast, so the concentration in the pore is nearly uniform.",
         "correct": true,
-        "feedback": "Correct."
+        "feedback": "Correct. Diffusion across the pore is much faster than the wall reaction, so the wall concentration equals the pore average."
       },
       {
-        "answer": "The reaction is so slow that it can be neglected altogether.",
+        "answer": "The wall reaction is so slow that it can be neglected in the whole column.",
         "correct": false,
         "feedback": "The reaction can still matter over the whole column. The condition only concerns the scale of one pore."
       },
       {
-        "answer": "Advection is faster than diffusion in the pore.",
+        "answer": "Advection is faster than diffusion, so the pore is flushed before it reacts.",
         "correct": false,
         "feedback": "There is no velocity in this group: it compares reaction with diffusion."
       }
@@ -180,17 +180,17 @@
     "type": "multiple_choice",
     "answers": [
       {
-        "answer": "No. The closure problem in the lecture was solved without flow and only gives $D_p$. With flow, $D_{\\mathrm{eff}} = D_p + \\alpha_L\\langle u\\rangle^f$ grows with the velocity.",
+        "answer": "No. Without flow it only gives $D_p$; mechanical dispersion grows with the velocity.",
         "correct": true,
-        "feedback": "Correct. Only $D_p$ (and $\\alpha_L$, within the scale range of the experiment) can be treated as material properties."
+        "feedback": "Correct. The closure problem in the lecture was solved without flow and only gives $D_p$. With flow, $D_{\\mathrm{eff}} = D_p + \\alpha_L\\langle u\\rangle^f$ grows with the velocity. Only $D_p$ (and $\\alpha_L$, within the scale range of the experiment) can be treated as material properties."
       },
       {
-        "answer": "Yes. $\\tau$ depends only on the geometry, so $D_{\\mathrm{eff}}$ does too.",
+        "answer": "Yes. $\\tau$ depends only on the pore geometry, so $D_{\\mathrm{eff}}$ is fixed as well.",
         "correct": false,
         "feedback": "True for $D_p$, but $D_{\\mathrm{eff}}$ also contains mechanical dispersion, which depends on the velocity."
       },
       {
-        "answer": "No, because $D_m$ depends on the flow rate.",
+        "answer": "No, because the molecular diffusivity $D_m$ changes with the flow rate.",
         "correct": false,
         "feedback": "$D_m$ is a property of the solute and the fluid, not of the flow."
       }

@@ -88,17 +88,17 @@
     "type": "multiple_choice",
     "answers": [
       {
-        "answer": "$D_p$ can differ, because it depends on the pore geometry (tortuosity, constrictions, dead-end pores), not on $\\phi$ alone.",
+        "answer": "$D_p$ can differ, because it also depends on the pore geometry.",
         "correct": true,
-        "feedback": "Correct."
+        "feedback": "Correct. $D_p$ depends on the pore geometry (tortuosity, constrictions, dead-end pores), not on $\\phi$ alone."
       },
       {
-        "answer": "Same porosity, so the same $D_p$.",
+        "answer": "$D_p$ is the same, because it depends only on the porosity.",
         "correct": false,
         "feedback": "Porosity says how much pore space there is, not how well connected or winding it is."
       },
       {
-        "answer": "$D_p$ is larger in clay because clay has smaller pores, so molecules collide less.",
+        "answer": "$D_p$ is larger in clay, because molecules collide less in small pores.",
         "correct": false,
         "feedback": "Molecular diffusion in water does not depend on pore size at these scales. The longer, constricted paths make $D_p$ smaller."
       }

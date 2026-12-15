@@ -132,22 +132,22 @@
     "type": "multiple_choice",
     "answers": [
       {
-        "answer": "…a volume flux per unit bulk cross-section; no fluid particle moves at this speed.",
+        "answer": "…a volume flux per unit bulk cross-section, not a real particle speed.",
         "correct": true,
-        "feedback": "Correct. It is $Q/A$, with $A$ the full cross-section including grains."
+        "feedback": "Correct. It is $Q/A$, with $A$ the full cross-section including grains. No fluid particle moves at this speed."
       },
       {
-        "answer": "…the average speed of the water in the pores.",
+        "answer": "…the average speed of the water as it moves through the pores.",
         "correct": false,
         "feedback": "No, that is $\\langle u\\rangle^f = \\langle u\\rangle/\\phi$."
       },
       {
-        "answer": "…the speed of the salt front.",
+        "answer": "…the speed at which the salt front moves through the column.",
         "correct": false,
         "feedback": "No. The front moves with the pore velocity (without retardation)."
       },
       {
-        "answer": "…smaller than the pore velocity only in clay.",
+        "answer": "…smaller than the pore velocity only in fine materials such as clay.",
         "correct": false,
         "feedback": "No. $\\langle u\\rangle^f = \\langle u\\rangle/\\phi > \\langle u\\rangle$ for every $\\phi < 1$."
       }
